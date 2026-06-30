@@ -60,13 +60,17 @@ export default async function Home() {
           <div className="space-y-4 text-center md:text-left">
             <h2 className="text-2xl font-bold text-gray-800">Hello, I'm Yuka</h2>
             <p className="text-gray-600 leading-relaxed">
-              大学でAIやWeb開発について学びながら、様々なアイデアを形にする活動をしています。
-              現在は、フロントエンド技術（Next.js）と使い慣れたCMS（WordPress）を組み合わせた、爆速で動くモダンなWebサイト制作に挑戦しています！
+              フロントエンドを中心に、アイディアを形にする活動をしています。現在同志社大学に在籍中。
+              技術面は勉強中ですが、現在はセブ島に留学し、Web開発の基礎となるHTML/CSSや、バックエンドの重要な技術であるデータベース（MySQL）を中心に勉強しながら自学でNext.jsやWordPressを組み合わせた、速くてモダンなWebサイト制作に挑戦しています。わからない技術に直面しても、各種AIツールを柔軟かつ徹底的に駆使して自走・解決する力があります。
+              現在はセブ島でITと言語を学びながら、最新技術をキャッチアップしています。能動的に動いてチームに貢献します。
             </p>
             <div className="flex justify-center md:justify-start gap-3">
+              <span className="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full">HTML</span>
+              <span className="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full">CSS</span>
+              <span className="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full">MySQL</span>
               <span className="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full">Next.js</span>
               <span className="px-3 py-1 bg-blue-50 text-blue-700 text-xs font-semibold rounded-full">WordPress</span>
-              <span className="px-3 py-1 bg-purple-50 text-purple-700 text-xs font-semibold rounded-full">Tailwind CSS</span>
+              
             </div>
           </div>
         </section>
